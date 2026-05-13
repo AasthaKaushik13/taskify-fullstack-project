@@ -1,0 +1,16 @@
+# Ignore environment files
+client/.env
+server/.env
+
+# Node modules
+client/node_modules/
+server/node_modules/
+
+# Build output
+client/dist/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
